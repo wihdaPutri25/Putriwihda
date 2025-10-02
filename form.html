@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form Pemesanan Tiket Pesawat</title>
+</head>
+<body>
+  <h2>Form Pemesanan Tiket Pesawat</h2>
+
+  <form>
+    <fieldset>
+      <legend>Informasi Penumpang</legend>
+      
+      <label for="nama">Nama Lengkap:</label>
+      <input type="text" id="nama" name="nama" value="Tachibana">
+      <br><br>
+
+      <label for="identitas">Nomor Identitas (KTP/Paspor):</label>
+      <input type="text" id="identitas" name="identitas" placeholder="nama lengkap">
+      <br><br>
+
+      <label for="jk">Jenis Kelamin:</label>
+      <select id="jk" name="jk">
+        <option value="laki" selected>Laki-laki</option>
+        <option value="perempuan">Perempuan</option>
+      </select>
+      <br><br>
+
+      <label for="email">Alamat Email:</label>
+      <input type="email" id="email" name="email" value="tachibana@example.com">
+      <br><br>
+
+      <label for="telepon">Nomor Telepon:</label>
+      <input type="tel" id="telepon" name="telepon" value="081234567890">
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Informasi Penerbangan</legend>
+      
+      <label for="berangkat">Bandara Keberangkatan:</label>
+      <select id="berangkat" name="berangkat">
+        <option selected>Soekarno-Hatta (CGK)</option>
+        <option>Ngurah Rai (DPS)</option>
+        <option>Juanda (SUB)</option>
+      </select>
+      <br><br>
+
+      <label for="tujuan">Bandara Tujuan:</label>
+      <select id="tujuan" name="tujuan">
+        <option>Soekarno-Hatta (CGK)</option>
+        <option selected>Ngurah Rai (DPS)</option>
+        <option>Juanda (SUB)</option>
+      </select>
+      <br><br>
+
+      <label for="tgl_berangkat">Tanggal Keberangkatan:</label>
+      <input type="date" id="tgl_berangkat" name="tgl_berangkat" value="2024-09-26">
+      <br><br>
+
+      <label for="tgl_pulang">Tanggal Kepulangan (opsional):</label>
+      <input type="date" id="tgl_pulang" name="tgl_pulang" value="2024-09-30">
+      <br><br>
+
+      <label for="jml">Jumlah Penumpang:</label>
+      <input type="number" id="jml" name="jml" min="1" max="10" value="1">
+      <br><br>
+
+      <label for="kelas">Kelas Penerbangan:</label>
+      <select id="kelas" name="kelas">
+        <option selected>Ekonomi</option>
+        <option>Bisnis</option>
+        <option>First Class</option>
+      </select>
+    </fieldset>
+
+    <br>
+
+    <fieldset>
+      <legend>Metode Pembayaran</legend>
+      <input type="radio" name="pembayaran" value="kartu" checked> Kartu Kredit <br>
+      <input type="radio" name="pembayaran" value="transfer"> Transfer Bank <br>
+      <input type="radio" name="pembayaran" value="ewallet"> E-Wallet (GoPay, OVO, dll.)
+    </fieldset>
+
+    <br>
+    <button type="submit">Pesan Tiket</button>
+  </form>   
+</body>
+</html>
